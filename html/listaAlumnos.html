@@ -5,52 +5,51 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     <title>Lista de Alumnos</title>
 </head>
 
-<body class="container" style="background-color: rgb(255, 197, 178);"
-    <header>
-        <center>
-            <h1>Listado de Alumnos</h1>
-            <h2>Nombre del Alumno</h2>
-        </center>
+<body class="container" style="background-color: rgb(255, 197, 178);">
+    
+    <header class="text-center my-4">
+        <h1>Listado de Alumnos</h1>
+        <h2>Nombre del Alumno</h2>
     </header>
 
     <section>
-        <center>
-            <label for="id">ID</label>
-            <input type="text" id="txtId" placeholder="ID" />
+        <div class="text-center mb-3">
+            <label for="txtId" class="form-label">ID</label>
+            <input type="text" id="txtId" class="form-control d-inline-block w-auto" placeholder="ID" />
 
-            <label for="">Nombre</label>
-            <input type="text" id="txtNombre" placeholder="Nombre" />
+            <label for="txtNombre" class="form-label ms-2">Nombre</label>
+            <input type="text" id="txtNombre" class="form-control d-inline-block w-auto" placeholder="Nombre" />
 
-            <label for="">Escuela</label>
-            <input type="text" id="txtEscuela" placeholder="Escuela" />
+            <label for="txtEscuela" class="form-label ms-2">Escuela</label>
+            <input type="text" id="txtEscuela" class="form-control d-inline-block w-auto" placeholder="Escuela" />
 
-            <button id="btnAgregar">Agregar</button>
+            <button id="btnAgregar" class="btn btn-primary ms-2">Agregar</button>
+        </div>
 
-            <hr />
+        <hr />
 
-            <p id = "pError" style="color: red;text-align: center;">
-                
+        <p id="pError" style="color: red; text-align: center; min-height: 24px;">
             </p>
 
-            <table class="table" id="tabla">
-                <thead>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover" id="tabla">
+                <thead class="table-dark">
                     <tr>
                         <th>ID</th>
                         <th>Nombre</th>
                         <th>Escuela</th>
                     </tr>
                 </thead>
-                <tbody id="tbody">
-                    <!-- tabla dinamica -->
-                </tbody>
-                
+                <tbody id="tbody" style="background-color: white;">
+                    </tbody>
             </table>
-        </center>
+        </div>
     </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
     <script src="/js/tablas.js"></script>
 </body>
 
