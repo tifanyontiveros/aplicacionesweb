@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 username.value = u.username;
                 email.value = u.email;
 
-                // DOMICILIO (como la imagen)
+            
                 calle.value = u.address.street;
                 zipcode.value = u.address.zipcode;
                 ciudad.value = u.address.city;
